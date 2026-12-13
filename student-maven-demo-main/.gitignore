@@ -1,0 +1,9 @@
+# Intellij
+.idea/
+out/
+*.iml
+
+# Maven
+target/.vs/
+.DS_Store
+target/
